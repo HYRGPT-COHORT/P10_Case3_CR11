@@ -1,0 +1,39 @@
+# Application properties with sensitive credentials
+src/main/resources/application.properties
+
+# IDE
+.vscode/
+.idea/
+*.iml
+*.iws
+*.ipr
+
+# Maven
+target/
+.m2/
+*.jar
+*.war
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Compiled
+*.class
+*.classpath
+
+# Log files
+*.log
+logs/
+
+# Build
+bin/
+dist/
+build/
+
+# Misc
+*.swp
+*.swo
+*~
+.project
+.settings/

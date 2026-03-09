@@ -1,0 +1,9 @@
+com.deloitte.flightreservation.config
+com.deloitte.flightreservation.controller
+com.deloitte.flightreservation.dao
+com.deloitte.flightreservation.dao.daoimpl
+com.deloitte.flightreservation.dto
+com.deloitte.flightreservation.exception
+com.deloitte.flightreservation.model
+com.deloitte.flightreservation.service
+com.deloitte.flightreservation.service.serviceimpl
